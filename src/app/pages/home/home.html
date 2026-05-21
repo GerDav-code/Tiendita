@@ -1,15 +1,14 @@
-
 <div class="dashboard">
 
   <!-- HEADER -->
   <div class="header">
     <div>
-      <h1>Dashboard Tienda</h1>
-      <p>Panel administrativo de ventas</p>
+      <h1>Dashboard Tiendita 🛍️</h1>
+      <p>Resumen general del negocio</p>
     </div>
 
     <button class="btn">
-      Nuevo Producto
+      + Nuevo Producto
     </button>
   </div>
 
@@ -17,23 +16,23 @@
   <div class="cards">
 
     <div class="card">
-      <h3>Ventas Totales</h3>
+      <h3>Ingresos del Mes</h3>
       <h2>$125,000</h2>
     </div>
 
     <div class="card">
-      <h3>Productos</h3>
-      <h2>145</h2>
+      <h3>Ventas Hoy</h3>
+      <h2>32</h2>
     </div>
 
     <div class="card">
-      <h3>Clientes</h3>
+      <h3>Clientes Activos</h3>
       <h2>560</h2>
     </div>
 
     <div class="card">
-      <h3>Pedidos</h3>
-      <h2>89</h2>
+      <h3>Pedidos Pendientes</h3>
+      <h2>14</h2>
     </div>
 
   </div>
@@ -42,11 +41,11 @@
   <div class="table-container">
 
     <div class="table-header">
-      <h2>Productos Más Vendidos</h2>
+      <h2>Últimos Pedidos</h2>
 
       <input
         type="text"
-        placeholder="Buscar producto..."
+        placeholder="Buscar pedido..."
       >
     </div>
 
@@ -54,10 +53,10 @@
 
       <thead>
         <tr>
+          <th>Cliente</th>
           <th>Producto</th>
-          <th>Ventas</th>
-          <th>Stock</th>
-          <th>Precio</th>
+          <th>Fecha</th>
+          <th>Total</th>
           <th>Estado</th>
         </tr>
       </thead>
@@ -65,49 +64,49 @@
       <tbody>
 
         <tr>
-          <td>Laptop Gamer</td>
-          <td>35</td>
-          <td>12</td>
-          <td>$18,500</td>
-          <td>
-            <span class="status low">
-              Pocas unidades
-            </span>
-          </td>
-        </tr>
-
-        <tr>
-          <td>Mouse RGB</td>
-          <td>80</td>
-          <td>30</td>
-          <td>$450</td>
+          <td>Juan Pérez</td>
+          <td>Playera Oversize</td>
+          <td>21/05/2026</td>
+          <td>$350</td>
           <td>
             <span class="status ok">
-              Disponible
+              Entregado
             </span>
           </td>
         </tr>
 
         <tr>
-          <td>Teclado Mecánico</td>
-          <td>55</td>
-          <td>20</td>
-          <td>$1,200</td>
-          <td>
-            <span class="status ok">
-              Disponible
-            </span>
-          </td>
-        </tr>
-
-        <tr>
-          <td>Monitor 24"</td>
-          <td>22</td>
-          <td>10</td>
-          <td>$3,900</td>
+          <td>María López</td>
+          <td>Sudadera Negra</td>
+          <td>21/05/2026</td>
+          <td>$650</td>
           <td>
             <span class="status low">
-              Pocas unidades
+              En proceso
+            </span>
+          </td>
+        </tr>
+
+        <tr>
+          <td>Carlos Ruiz</td>
+          <td>Gorra Urbana</td>
+          <td>20/05/2026</td>
+          <td>$280</td>
+          <td>
+            <span class="status ok">
+              Entregado
+            </span>
+          </td>
+        </tr>
+
+        <tr>
+          <td>Ana Martínez</td>
+          <td>Pantalón Cargo</td>
+          <td>20/05/2026</td>
+          <td>$890</td>
+          <td>
+            <span class="status low">
+              En envío
             </span>
           </td>
         </tr>
@@ -115,33 +114,45 @@
       </tbody>
 
     </table>
+
   </div>
 
   <!-- SECCION INFERIOR -->
   <div class="bottom-section">
 
     <div class="box">
-      <h2>Resumen Diario</h2>
+      <h2>Objetivos del Mes</h2>
 
       <div class="progress-item">
         <div class="progress-text">
-          <span>Ventas</span>
-          <span>75%</span>
+          <span>Meta de ventas</span>
+          <span>85%</span>
         </div>
 
         <div class="progress-bar">
-          <div class="progress fill-75"></div>
+          <div class="progress fill-75" style="width:85%"></div>
         </div>
       </div>
 
       <div class="progress-item">
         <div class="progress-text">
-          <span>Pedidos entregados</span>
-          <span>60%</span>
+          <span>Pedidos completados</span>
+          <span>68%</span>
         </div>
 
         <div class="progress-bar">
-          <div class="progress fill-60"></div>
+          <div class="progress fill-60" style="width:68%"></div>
+        </div>
+      </div>
+
+      <div class="progress-item">
+        <div class="progress-text">
+          <span>Satisfacción clientes</span>
+          <span>92%</span>
+        </div>
+
+        <div class="progress-bar">
+          <div class="progress fill-75" style="width:92%"></div>
         </div>
       </div>
 
@@ -151,10 +162,11 @@
       <h2>Actividad Reciente</h2>
 
       <ul>
-        <li> Nuevo pedido realizado</li>
-        <li> Producto agregado al inventario</li>
-        <li> Pago confirmado</li>
-        <li> Pedido enviado</li>
+        <li>🛒 Nuevo pedido #245 recibido</li>
+        <li>📦 Producto "Sudadera Negra" actualizado</li>
+        <li>💳 Pago de $890 confirmado</li>
+        <li>🚚 Pedido #241 enviado</li>
+        <li>⭐ Nueva reseña de cliente recibida</li>
       </ul>
     </div>
 
