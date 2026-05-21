@@ -204,4 +204,9 @@ import { ChangeDetectionStrategy, Component } from '@angular/core';
   `],
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
-export class Home {}
+export class Home {
+
+  constructor() {
+    console.log('Hello, World!');
+  }
+}
