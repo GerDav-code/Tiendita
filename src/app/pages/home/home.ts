@@ -1,9 +1,11 @@
 import { ChangeDetectionStrategy, Component } from '@angular/core';
+import { Products } from './products/products';
+import { Nabvar } from '../nabvar/nabvar';
 
 @Component({
   selector: 'app-home',
   standalone: true,
-  imports: [],
+  imports: [Nabvar],
   templateUrl: './home.html',
   styles: [`
     :host {
