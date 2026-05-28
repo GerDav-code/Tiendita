@@ -1,0 +1,166 @@
+<!-- products.html -->
+
+<div class="dashboard">
+
+  <!-- Header -->
+  <div class="header">
+    <div>
+      <h1>Panel de Productos</h1>
+      <p>Administra tus productos e inventario</p>
+    </div>
+
+    <button class="btn" routerLink="/formulario">
+  + Agregar Producto
+</button>
+  </div>
+
+  <!-- Cards -->
+  <div class="cards">
+
+    <div class="card">
+      <h3>Total de Productos</h3>
+      <h2>1,245</h2>
+    </div>
+
+    <div class="card">
+      <h3>Poco Stock</h3>
+      <h2>32</h2>
+    </div>
+
+    <div class="card">
+      <h3>Categorías</h3>
+      <h2>18</h2>
+    </div>
+
+    <div class="card">
+      <h3>Ventas Totales</h3>
+      <h2>$24,500</h2>
+    </div>
+
+  </div>
+
+  <!-- Table -->
+  <div class="table-container">
+
+    <div class="table-header">
+      <h2>Lista de Productos</h2>
+
+      <input
+        type="text"
+        placeholder="Buscar producto..."
+      >
+    </div>
+
+    <table>
+
+      <thead>
+        <tr>
+          <th>Producto</th>
+          <th>Categoría</th>
+          <th>Precio</th>
+          <th>Stock</th>
+          <th>Estado</th>
+        </tr>
+      </thead>
+
+      <tbody>
+
+        <tr>
+          <td>Laptop HP</td>
+          <td>Electrónica</td>
+          <td>$850</td>
+          <td>25</td>
+          <td>
+            <span class="status ok">Disponible</span>
+          </td>
+        </tr>
+
+        <tr>
+          <td>Mouse Inalámbrico</td>
+          <td>Accesorios</td>
+          <td>$35</td>
+          <td>10</td>
+          <td>
+            <span class="status low">Poco Stock</span>
+          </td>
+        </tr>
+
+        <tr>
+          <td>Teclado Gamer</td>
+          <td>Accesorios</td>
+          <td>$120</td>
+          <td>40</td>
+          <td>
+            <span class="status ok">Disponible</span>
+          </td>
+        </tr>
+
+        <tr>
+          <td>Monitor 24"</td>
+          <td>Electrónica</td>
+          <td>$300</td>
+          <td>5</td>
+          <td>
+            <span class="status low">Poco Stock</span>
+          </td>
+        </tr>
+
+      </tbody>
+
+    </table>
+
+  </div>
+
+  <!-- Bottom Section -->
+  <div class="bottom-section">
+
+    <!-- Categories -->
+    <div class="box">
+
+      <h2>Categorías Principales</h2>
+
+      <div class="progress-item">
+
+        <div class="progress-text">
+          <span>Electrónica</span>
+          <span>75%</span>
+        </div>
+
+        <div class="progress-bar">
+          <div class="progress fill-75"></div>
+        </div>
+
+      </div>
+
+      <div class="progress-item">
+
+        <div class="progress-text">
+          <span>Accesorios</span>
+          <span>60%</span>
+        </div>
+
+        <div class="progress-bar">
+          <div class="progress fill-60"></div>
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- Activity -->
+    <div class="box">
+
+      <h2>Actividad Reciente</h2>
+
+      <ul>
+        <li>Nuevo producto agregado: Logitech Headset</li>
+        <li>Stock actualizado para Laptop HP</li>
+        <li>El Monitor 24" tiene poco stock</li>
+        <li>Venta completada de Mouse Inalámbrico</li>
+      </ul>
+
+    </div>
+
+  </div>
+
+</div>

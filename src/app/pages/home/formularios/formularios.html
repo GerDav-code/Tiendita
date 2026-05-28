@@ -1,0 +1,140 @@
+<!-- add-product.html -->
+
+<div class="background-shapes">
+  <div class="shape one"></div>
+  <div class="shape two"></div>
+</div>
+
+<div class="form-container">
+
+  <!-- Header -->
+  <div class="form-header">
+
+    <div class="header-text">
+      <span class="badge">Inventario</span>
+
+      <h1>Agregar Producto</h1>
+
+      <p>
+        Registra un nuevo producto dentro del sistema
+        de inventario de manera rápida y sencilla.
+      </p>
+    </div>
+
+    <button class="btn-back" routerLink="/products">
+      ⬅ Volver
+    </button>
+
+  </div>
+
+  <!-- Formulario -->
+  <form (ngSubmit)="saveProduct()" #productForm="ngForm">
+
+    <div class="form-grid">
+
+      <!-- Nombre -->
+      <div class="form-group">
+        <label>Nombre del Producto</label>
+
+        <input
+          type="text"
+          name="name"
+          [(ngModel)]="product.name"
+          placeholder="Ejemplo: Laptop HP"
+          required
+        >
+      </div>
+
+      <!-- Categoría -->
+      <div class="form-group">
+        <label>Categoría</label>
+
+        <select
+          name="category"
+          [(ngModel)]="product.category"
+          required
+        >
+          <option value="">Selecciona una categoría</option>
+          <option value="Electrónica">Electrónica</option>
+          <option value="Accesorios">Accesorios</option>
+          <option value="Gaming">Gaming</option>
+          <option value="Oficina">Oficina</option>
+        </select>
+      </div>
+
+      <!-- Precio -->
+      <div class="form-group">
+        <label>Precio</label>
+
+        <input
+          type="number"
+          name="price"
+          [(ngModel)]="product.price"
+          placeholder="$0.00"
+          required
+        >
+      </div>
+
+      <!-- Stock -->
+      <div class="form-group">
+        <label>Stock</label>
+
+        <input
+          type="number"
+          name="stock"
+          [(ngModel)]="product.stock"
+          placeholder="0"
+          required
+        >
+      </div>
+
+      <!-- Imagen -->
+      <div class="form-group full-width">
+        <label>URL de Imagen</label>
+
+        <input
+          type="text"
+          name="image"
+          [(ngModel)]="product.image"
+          placeholder="https://imagen.com/producto.jpg"
+        >
+      </div>
+
+      <!-- Descripción -->
+      <div class="form-group full-width">
+        <label>Descripción</label>
+
+        <textarea
+          rows="5"
+          name="description"
+          [(ngModel)]="product.description"
+          placeholder="Describe las características principales del producto..."
+        ></textarea>
+      </div>
+
+    </div>
+
+    <!-- Botones -->
+    <div class="buttons">
+
+      <button
+        type="button"
+        class="btn-cancel"
+        routerLink="/products"
+      >
+        Cancelar
+      </button>
+
+      <button
+        type="submit"
+        class="btn-save"
+        [disabled]="productForm.invalid"
+      >
+        Guardar Producto
+      </button>
+
+    </div>
+
+  </form>
+
+</div>
