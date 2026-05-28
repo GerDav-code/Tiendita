@@ -1,20 +1,33 @@
 <!-- add-product.html -->
 
+<div class="background-shapes">
+  <div class="shape one"></div>
+  <div class="shape two"></div>
+</div>
+
 <div class="form-container">
 
   <!-- Header -->
   <div class="form-header">
-    <div>
+
+    <div class="header-text">
+      <span class="badge">Inventario</span>
+
       <h1>Agregar Producto</h1>
-      <p>Registra un nuevo producto en el inventario</p>
+
+      <p>
+        Registra un nuevo producto dentro del sistema
+        de inventario de manera rápida y sencilla.
+      </p>
     </div>
 
     <button class="btn-back" routerLink="/products">
-      Volver
+      ⬅ Volver
     </button>
+
   </div>
 
-  <!-- Form -->
+  <!-- Formulario -->
   <form (ngSubmit)="saveProduct()" #productForm="ngForm">
 
     <div class="form-grid">
@@ -22,6 +35,7 @@
       <!-- Nombre -->
       <div class="form-group">
         <label>Nombre del Producto</label>
+
         <input
           type="text"
           name="name"
@@ -31,7 +45,7 @@
         >
       </div>
 
-      <!-- Categoria -->
+      <!-- Categoría -->
       <div class="form-group">
         <label>Categoría</label>
 
@@ -56,7 +70,7 @@
           type="number"
           name="price"
           [(ngModel)]="product.price"
-          placeholder="0.00"
+          placeholder="$0.00"
           required
         >
       </div>
@@ -82,7 +96,7 @@
           type="text"
           name="image"
           [(ngModel)]="product.image"
-          placeholder="https://..."
+          placeholder="https://imagen.com/producto.jpg"
         >
       </div>
 
@@ -94,13 +108,13 @@
           rows="5"
           name="description"
           [(ngModel)]="product.description"
-          placeholder="Describe el producto..."
+          placeholder="Describe las características principales del producto..."
         ></textarea>
       </div>
 
     </div>
 
-    <!-- Buttons -->
+    <!-- Botones -->
     <div class="buttons">
 
       <button
